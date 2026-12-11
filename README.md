@@ -117,14 +117,6 @@ paper/                   Four-page short-paper template
 outputs/                 Generated checkpoints, tables, scores, and figures
 ```
 
-## Reproducibility notes
-
-- The configuration fixes the data split seed and all reported mask ratios.
-- Test images are processed in the same deterministic order for paired analyses.
-- The random control is architecture-matched, but a stronger follow-up should average over multiple random initializations and training seeds.
-- Do not treat masking sensitivity as proof of causal feature importance.
-- Report the raw and corrected NRB values together, along with confidence intervals and effect sizes.
-
 ## License and use
 
 This code is intended for research and educational use. Ensure that you comply with CIFAR-10's dataset terms and cite any external datasets or models used in extensions of this work.
