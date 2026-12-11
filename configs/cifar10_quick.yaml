@@ -1,0 +1,17 @@
+# Fits a 4 GB GPU. Increase epochs to 20 after the first successful run.
+seed: 2026
+device: cuda
+data_dir: data
+output_dir: outputs/cifar10_quick
+batch_size: 128
+workers: 2
+epochs: 8
+learning_rate: 0.0005
+weight_decay: 0.0001
+patience: 3
+val_per_class: 500
+alphas: [0.10, 0.15, 0.20]
+primary_alpha: 0.15
+bootstrap_replicates: 2000
+permutation_replicates: 5000
+models: [cnn, tinyvit]

@@ -1,0 +1,2 @@
+[console_scripts]
+nrb-paper = nrb_paper.cli:main

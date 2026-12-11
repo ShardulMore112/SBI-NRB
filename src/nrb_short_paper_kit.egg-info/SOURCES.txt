@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/nrb_paper/__init__.py
+src/nrb_paper/cli.py
+src/nrb_paper/data.py
+src/nrb_paper/metrics.py
+src/nrb_paper/models.py
+src/nrb_paper/runner.py
+src/nrb_short_paper_kit.egg-info/PKG-INFO
+src/nrb_short_paper_kit.egg-info/SOURCES.txt
+src/nrb_short_paper_kit.egg-info/dependency_links.txt
+src/nrb_short_paper_kit.egg-info/entry_points.txt
+src/nrb_short_paper_kit.egg-info/requires.txt
+src/nrb_short_paper_kit.egg-info/top_level.txt
+tests/test_core.py
