@@ -4,7 +4,7 @@ A reproducible, laptop-friendly implementation of **Sensitivity Bias Index (SBI)
 
 It is designed for a compact empirical study on **CIFAR-10**: a small CNN and a Tiny Vision Transformer are trained on the same split, evaluated with identical masks, compared across mask sizes, and checked against architecture-matched untrained controls.
 
-> **Manuscript:** [open the shared manuscript](https://drive.google.com/file/d/1WuSOrA2w83-TtzIcP5GT1gGrzTmozwz8/view?usp=sharing)
+> **Formulation:** [Open the shared PDF](https://drive.google.com/file/d/1WuSOrA2w83-TtzIcP5GT1gGrzTmozwz8/view?usp=sharing)
 
 ## Research question
 
@@ -124,17 +124,6 @@ outputs/                 Generated checkpoints, tables, scores, and figures
 - The random control is architecture-matched, but a stronger follow-up should average over multiple random initializations and training seeds.
 - Do not treat masking sensitivity as proof of causal feature importance.
 - Report the raw and corrected NRB values together, along with confidence intervals and effect sizes.
-
-## Short-paper scope
-
-This is an empirical methods study, not a state-of-the-art classification benchmark. A defensible conclusion is that regional masking behavior can be architecture-dependent and that random-model baselines materially affect interpretation. The current four-page writing scaffold is available at `paper/short_paper_template.md`.
-
-## Suggested next steps
-
-1. Repeat the complete experiment with two additional seeds.
-2. Add a second balanced image dataset.
-3. Report class-conditional NRB to determine whether effects vary by image class.
-4. Compare the baseline-corrected result across fill strategies.
 
 ## License and use
 
